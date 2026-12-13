@@ -1,6 +1,9 @@
 {
   "name": "site-design",
-  "owner": { "name": "Akshat Gadhwal" },
+  "owner": {
+    "name": "Akshat Gadhwal"
+  },
+  "description": "Claude skill for designing and building consistent, professional websites: brand interview, 12 personas, design tokens and a screenshot self-check.",
   "plugins": [
     {
       "name": "site-design",
