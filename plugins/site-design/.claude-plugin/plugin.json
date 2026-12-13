@@ -1,0 +1,7 @@
+{
+  "name": "site-design",
+  "version": "0.1.0",
+  "description": "Design and build consistent, professional websites: brand interview, 12 personas, design tokens, screenshot self-check.",
+  "author": { "name": "Akshat Gadhwal" },
+  "license": "MIT"
+}

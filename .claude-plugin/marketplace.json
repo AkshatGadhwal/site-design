@@ -1,0 +1,11 @@
+{
+  "name": "site-design",
+  "owner": { "name": "Akshat Gadhwal" },
+  "plugins": [
+    {
+      "name": "site-design",
+      "source": "./plugins/site-design",
+      "description": "Design and build consistent, professional websites: brand interview, 12 personas, design tokens, screenshot self-check."
+    }
+  ]
+}
